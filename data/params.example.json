@@ -1,0 +1,25 @@
+{
+  "_note": "参数区间取自公开文献(见 sources);模型简化,非全流程;结论为量级示意。",
+  "_benchmark": "FDCA/PEF 首厂起步(Avantium⚠)",
+  "_ranges": [
+    "hydrolysis",
+    "dehydration",
+    "oxidation"
+  ],
+  "unit": "% FDCA/生物质",
+  "seed": 20261214,
+  "n_monte": 5000,
+  "hydrolysis": {
+    "min": 0.5,
+    "max": 0.9
+  },
+  "dehydration": {
+    "min": 0.2,
+    "max": 0.6
+  },
+  "oxidation": {
+    "min": 0.5,
+    "max": 0.9
+  },
+  "stoich": 0.6
+}
